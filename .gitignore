@@ -1,0 +1,26 @@
+# Dependencies
+backend/node_modules
+frontend/node_modules
+
+# Environment variables
+backend/.env
+frontend/.env
+
+# Build files
+frontend/build
+
+# Testing
+frontend/coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode
+.idea
